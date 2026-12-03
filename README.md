@@ -13,6 +13,13 @@ MY CERTIFICATIONS
 3. TIME FREQUENCY ANALYSIS      
    Provider   : MathWorks Training Services      
    Completion : 100%      
-   Certificate: Time_frequency_Analysis_MathWorks.pdf      
+   Certificate: Time_frequency_Analysis_MathWorks.pdf
+
+4. DIGITAL PRODUCTIVITY WITH AI     
+   Platform    : Passport To Earning(P2E) Skills     
+   Organization: YuWaah! / UNICEF     
+   Score       : 95%     
+   
+         
    
    
