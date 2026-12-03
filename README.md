@@ -21,7 +21,7 @@ MY CERTIFICATIONS
    Score       : 95%
    Certificate : Digital_Productivity_with_AI.pdf     
         
-5. WEBSITE BUILDING
+5. WEBSITE BUILDING     
    Institution: Sathyabama Institute Of Science And Technology     
    Orgaised By: ISTE Student Chapter     
    Certificate: Women_In_Tech_Website_Building.pdf     
