@@ -18,7 +18,7 @@ MY CERTIFICATIONS
 4. DIGITAL PRODUCTIVITY WITH AI     
    Platform    : Passport To Earning(P2E) Skills     
    Organization: YuWaah! / UNICEF     
-   Score       : 95%
+   Score       : 95%     
    Certificate : Digital_Productivity_with_AI.pdf     
         
 5. WEBSITE BUILDING     
